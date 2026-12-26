@@ -470,7 +470,7 @@ const cl=document.getElementById('cl'),ci=document.getElementById('contact');
 function upd(){const ch=f.querySelector('input[name=ch]:checked').value;cl.textContent=CL[cur][ch];const wa=ch==='WhatsApp';ci.autocomplete=wa?'tel':'username';ci.inputMode=wa?'tel':'text'}
 f.querySelectorAll('input[name=ch]').forEach(r=>r.addEventListener('change',upd));
 upd();
-const EP='WORKER_URL';
+const EP='https://zayavky.secretariuk-psy.workers.dev/';
 const btn=f.querySelector('button[type=submit]');
 f.addEventListener('submit',async e=>{
 e.preventDefault();
